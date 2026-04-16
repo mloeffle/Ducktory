@@ -167,6 +167,7 @@
   --ducktory-font-weight-medium: 500;
   --ducktory-font-weight-semibold: 600;
   --ducktory-font-weight-bold: 700;
+  --ducktory-tracking-wide: 0.025em;
   --ducktory-radius-xl: 0.75rem;
   --ducktory-radius-2xl: 1rem;
   --ducktory-default-transition-duration: 150ms;
@@ -216,6 +217,9 @@
 }
 .ducktory\:mt-auto {
   margin-top: auto;
+}
+.ducktory\:mb-3 {
+  margin-bottom: calc(var(--ducktory-spacing) * 3);
 }
 .ducktory\:mb-4 {
   margin-bottom: calc(var(--ducktory-spacing) * 4);
@@ -270,6 +274,9 @@
 }
 .ducktory\:w-full {
   width: 100%;
+}
+.ducktory\:w-px {
+  width: 1px;
 }
 .ducktory\:max-w-6xl {
   max-width: var(--ducktory-container-6xl);
@@ -328,12 +335,18 @@
 .ducktory\:gap-4 {
   gap: calc(var(--ducktory-spacing) * 4);
 }
+.ducktory\:gap-8 {
+  gap: calc(var(--ducktory-spacing) * 8);
+}
 .ducktory\:-space-y-2 {
   :where(& > :not(:last-child)) {
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--ducktory-spacing) * -2) * var(--tw-space-y-reverse));
     margin-block-end: calc(calc(var(--ducktory-spacing) * -2) * calc(1 - var(--tw-space-y-reverse)));
   }
+}
+.ducktory\:self-stretch {
+  align-self: stretch;
 }
 .ducktory\:overflow-scroll {
   overflow: scroll;
@@ -464,6 +477,10 @@
   --tw-font-weight: var(--ducktory-font-weight-semibold);
   font-weight: var(--ducktory-font-weight-semibold);
 }
+.ducktory\:tracking-wide {
+  --tw-tracking: var(--ducktory-tracking-wide);
+  letter-spacing: var(--ducktory-tracking-wide);
+}
 .ducktory\:text-gray {
   color: var(--ducktory-color-gray);
 }
@@ -478,6 +495,9 @@
 }
 .ducktory\:capitalize {
   text-transform: capitalize;
+}
+.ducktory\:uppercase {
+  text-transform: uppercase;
 }
 .ducktory\:underline {
   text-decoration-line: underline;
@@ -521,6 +541,11 @@
     }
   }
 }
+.ducktory\:lg\:block {
+  @media (width >= 64rem) {
+    display: block;
+  }
+}
 .ducktory\:lg\:flex {
   @media (width >= 64rem) {
     display: flex;
@@ -562,6 +587,10 @@
   initial-value: solid;
 }
 @property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
   syntax: "*";
   inherits: false;
 }
@@ -636,6 +665,7 @@
       --tw-space-y-reverse: 0;
       --tw-border-style: solid;
       --tw-font-weight: initial;
+      --tw-tracking: initial;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
       --tw-shadow-alpha: 100%;

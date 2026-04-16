@@ -196,6 +196,16 @@ function extendComponents(nuxt: Nuxt, options: DucktoryOptions, resolver: Resolv
       name: 'DucktoryMobileMenu',
       filePath: resolver.resolve('runtime/components/DucktoryMobileMenu.vue'),
     })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindColorPalette',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindColorPalette.vue'),
+    })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindTypography',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindTypography.vue'),
+    })
   })
 }
 
