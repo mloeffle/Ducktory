@@ -1,4 +1,4 @@
-/*! tailwindcss v4.1.18 | MIT License | https://tailwindcss.com */
+/*! tailwindcss v4.2.2 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer base {
   #ducktory {
@@ -196,6 +196,9 @@
 .ducktory\:my-2 {
   margin-block: calc(var(--ducktory-spacing) * 2);
 }
+.ducktory\:mt-1 {
+  margin-top: calc(var(--ducktory-spacing) * 1);
+}
 .ducktory\:mt-2 {
   margin-top: calc(var(--ducktory-spacing) * 2);
 }
@@ -217,6 +220,9 @@
 .ducktory\:mb-4 {
   margin-bottom: calc(var(--ducktory-spacing) * 4);
 }
+.ducktory\:mb-6 {
+  margin-bottom: calc(var(--ducktory-spacing) * 6);
+}
 .ducktory\:block {
   display: block;
 }
@@ -231,6 +237,9 @@
 }
 .ducktory\:h-6 {
   height: calc(var(--ducktory-spacing) * 6);
+}
+.ducktory\:h-8 {
+  height: calc(var(--ducktory-spacing) * 8);
 }
 .ducktory\:h-12 {
   height: calc(var(--ducktory-spacing) * 12);
@@ -249,6 +258,9 @@
 }
 .ducktory\:w-12 {
   width: calc(var(--ducktory-spacing) * 12);
+}
+.ducktory\:w-16 {
+  width: calc(var(--ducktory-spacing) * 16);
 }
 .ducktory\:w-32 {
   width: calc(var(--ducktory-spacing) * 32);
@@ -289,6 +301,9 @@
 .ducktory\:content-center {
   align-content: center;
 }
+.ducktory\:items-baseline {
+  align-items: baseline;
+}
 .ducktory\:items-center {
   align-items: center;
 }
@@ -301,8 +316,14 @@
 .ducktory\:justify-end {
   justify-content: flex-end;
 }
+.ducktory\:gap-1 {
+  gap: calc(var(--ducktory-spacing) * 1);
+}
 .ducktory\:gap-2 {
   gap: calc(var(--ducktory-spacing) * 2);
+}
+.ducktory\:gap-3 {
+  gap: calc(var(--ducktory-spacing) * 3);
 }
 .ducktory\:gap-4 {
   gap: calc(var(--ducktory-spacing) * 4);
@@ -323,6 +344,9 @@
 .ducktory\:overflow-y-auto {
   overflow-y: auto;
 }
+.ducktory\:rounded {
+  border-radius: 0.25rem;
+}
 .ducktory\:rounded-2xl {
   border-radius: var(--ducktory-radius-2xl);
 }
@@ -333,6 +357,10 @@
   border-style: var(--tw-border-style);
   border-width: 2px;
 }
+.ducktory\:border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
 .ducktory\:border-b {
   border-bottom-style: var(--tw-border-style);
   border-bottom-width: 1px;
@@ -342,6 +370,9 @@
   @supports (color: color-mix(in lab, red, red)) {
     border-color: color-mix(in oklab, var(--ducktory-color-secondary) 30%, transparent);
   }
+}
+.ducktory\:border-t-primary {
+  border-top-color: var(--ducktory-color-primary);
 }
 .ducktory\:border-b-primary {
   border-bottom-color: var(--ducktory-color-primary);
@@ -445,8 +476,17 @@
 .ducktory\:text-white {
   color: var(--ducktory-color-white);
 }
+.ducktory\:capitalize {
+  text-transform: capitalize;
+}
 .ducktory\:underline {
   text-decoration-line: underline;
+}
+.ducktory\:opacity-60 {
+  opacity: 60%;
+}
+.ducktory\:opacity-70 {
+  opacity: 70%;
 }
 .ducktory\:shadow-lg {
   --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
@@ -498,12 +538,12 @@
 }
 .ducktory\:xl\:w-1\/3 {
   @media (width >= 80rem) {
-    width: calc(1/3 * 100%);
+    width: calc(1 / 3 * 100%);
   }
 }
 .ducktory\:xl\:w-2\/3 {
   @media (width >= 80rem) {
-    width: calc(2/3 * 100%);
+    width: calc(2 / 3 * 100%);
   }
 }
 .ducktory\:xl\:flex-row-reverse {

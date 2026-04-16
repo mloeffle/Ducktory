@@ -163,6 +163,13 @@ function registerPages(resolver: Resolver, options: DucktoryOptions, nuxt: Nuxt)
       file: resolver.resolve('runtime/pages/story.vue'),
       meta: { layout: 'ducktory' },
     })
+
+    pages.push({
+      name: 'ducktory-tailwind',
+      path: path.join(options.path, '/integrations/tailwind'),
+      file: resolver.resolve('runtime/pages/tailwind.vue'),
+      meta: { layout: 'ducktory' },
+    })
   })
 }
 
