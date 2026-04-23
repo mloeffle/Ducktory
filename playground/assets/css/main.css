@@ -1,2 +1,18 @@
 @import "tailwindcss";
-@import "@nuxt/ui";
+/* @import "@nuxt/ui"; */
+
+@theme {
+    --color-lavender-50: oklch(0.958 0.011 316.68);
+    --color-lavender-100: oklch(0.917 0.023 317.22);
+    --color-lavender-200: oklch(0.84 0.046 316.77);
+    --color-lavender-300: oklch(0.759 0.072 316.14);
+    --color-lavender-400: oklch(0.683 0.098 317.36);
+    --color-lavender-500: oklch(0.6 0.115 317.4);
+    --color-lavender-600: oklch(0.52 0.098 317.41);
+    --color-lavender-700: oklch(0.432 0.083 317.64);
+    --color-lavender-800: oklch(0.351 0.067 317.11);
+    --color-lavender-900: oklch(0.265 0.05 317.41);
+    --color-lavender-950: oklch(0.225 0.043 317.4);
+
+    --ui-primary: var(--color-lavender-400, oklch(0.683 0.098 317.36))
+}

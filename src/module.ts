@@ -95,7 +95,7 @@ export default defineNuxtModule<DucktoryOptions>({
      * This also allows the integrations to register custom hooks and
      * modify the Nuxt Options.
      */
-    loadIntegrations(logger)
+    loadIntegrations(logger, nuxt)
 
     /**
      * Extend the vite bundler to remove the `defineStoryMeta` composable from the final
@@ -206,6 +206,16 @@ function extendComponents(nuxt: Nuxt, options: DucktoryOptions, resolver: Resolv
       name: 'DucktoryIntegrationTailwindTypography',
       filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindTypography.vue'),
     })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindBorders',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindBorders.vue'),
+    })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindSpacing',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindSpacing.vue'),
+    })
   })
 }
 
@@ -262,6 +272,59 @@ function registerCustomTypes() {
         }
 
         export {}
+      `,
+  })
+
+  addTypeTemplate({
+    filename: 'ducktory-tailwind-config.d.ts',
+    getContents: () => `
+        interface TailwindThemeVar {
+          name: string
+          variable: string
+          value: string
+          origin: 'default' | 'overridden' | 'custom'
+        }
+        interface TailwindFontSizeVar extends TailwindThemeVar {
+          lineHeightValue: string
+        }
+        interface TailwindColorShade {
+          shade: string
+          value: string
+          origin: 'default' | 'overridden' | 'custom'
+        }
+        interface TailwindColorGroup {
+          name: string
+          shades: TailwindColorShade[]
+          isSingle: boolean
+          singleValue: string
+          origin: 'default' | 'overridden' | 'custom'
+        }
+        interface DucktoryTailwindTheme {
+          enabled: boolean
+          colors: TailwindColorGroup[]
+          fonts: TailwindThemeVar[]
+          fontWeights: TailwindThemeVar[]
+          fontSizes: TailwindFontSizeVar[]
+          tracking: TailwindThemeVar[]
+          leading: TailwindThemeVar[]
+          radius: TailwindThemeVar[]
+          shadows: TailwindThemeVar[]
+          insetShadows: TailwindThemeVar[]
+          dropShadows: TailwindThemeVar[]
+          textShadows: TailwindThemeVar[]
+          spacing: TailwindThemeVar | null
+          breakpoints: TailwindThemeVar[]
+          containers: TailwindThemeVar[]
+          blur: TailwindThemeVar[]
+          ease: TailwindThemeVar[]
+          animations: TailwindThemeVar[]
+          perspective: TailwindThemeVar[]
+          aspect: TailwindThemeVar[]
+        }
+        declare module '#build/ducktory-tailwind-config.mjs' {
+          export const tailwindEnabled: boolean
+          export const tailwindTheme: DucktoryTailwindTheme | null
+        }
       `,
   })
 }

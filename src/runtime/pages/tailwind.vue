@@ -5,15 +5,19 @@ useHead({ title: 'Ducktory - Tailwind CSS Preview' })
 </script>
 
 <template>
-  <div>
-    <h1 class="ducktory:text-center ducktory:text-secondary ducktory:text-xl ducktory:font-semibold ducktory:mt-6">
-      Tailwind CSS Preview
-    </h1>
-    <p class="ducktory:text-center ducktory:text-secondary ducktory:text-sm ducktory:mt-1 ducktory:opacity-70">
-      Rendered using the project's own Tailwind CSS configuration
-    </p>
+  <div class="ducktory:flex ducktory:flex-col ducktory:gap-6">
+    <div class="ducktory:text-center">
+      <h1 class="ducktory:text-secondary ducktory:text-xl ducktory:font-semibold ducktory:mt-6">
+        Tailwind CSS Preview
+      </h1>
+      <p class="ducktory:text-secondary ducktory:text-sm ducktory:mt-1 ducktory:opacity-70">
+        Rendered using the project's own Tailwind CSS configuration
+      </p>
+    </div>
 
-    <DucktoryIntegrationTailwindColorPalette class="ducktory:mt-6" />
-    <DucktoryIntegrationTailwindTypography class="ducktory:mt-6" />
+    <DucktoryIntegrationTailwindColorPalette />
+    <DucktoryIntegrationTailwindTypography />
+    <DucktoryIntegrationTailwindBorders />
+    <DucktoryIntegrationTailwindSpacing />
   </div>
 </template>
