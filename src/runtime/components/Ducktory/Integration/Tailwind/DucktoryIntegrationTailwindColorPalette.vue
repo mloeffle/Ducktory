@@ -17,7 +17,7 @@ const defaultColors = tailwindTheme?.colors.filter(c => c.origin === 'default') 
     v-else
     class="ducktory:bg-white ducktory:rounded-2xl ducktory:p-6"
   >
-    <h2 class="ducktory:text-xl ducktory:text-secondary ducktory:text-center ducktory:mb-6">
+    <h2 class="ducktory:text-xl ducktory:text-secondary ducktory:text-center ducktory:mb-6 ducktory:brightness-50">
       Color Palette
     </h2>
 

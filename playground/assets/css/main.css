@@ -2,6 +2,7 @@
 /* @import "@nuxt/ui"; */
 
 @theme {
+    /* you can change variables here to test if custimzed values are found and applied correctly */
     --color-lavender-50: oklch(0.958 0.011 316.68);
     --color-lavender-100: oklch(0.917 0.023 317.22);
     --color-lavender-200: oklch(0.84 0.046 316.77);
@@ -14,5 +15,14 @@
     --color-lavender-900: oklch(0.265 0.05 317.41);
     --color-lavender-950: oklch(0.225 0.043 317.4);
 
-    --ui-primary: var(--color-lavender-400, oklch(0.683 0.098 317.36))
+    --ui-primary: var(--color-lavender-400, oklch(0.683 0.098 317.36));
+
+    /* TODO: can we sort this? by default will be at end */
+    --blur-2xs: 2px;
+    /* TODO: is registered correctly, but not shown as 'new' */
+    --spacing-10: 40px;
+    /* TODO: is registered correctly, but not shown as 'new' */
+    --font-sans: 'Times New Roman', sans-serif;
+
+    /* TODO: other filters are not available, styles defined through eg `--tw-brightness`, so starting with tw but i cannot find the definitions for that */
 }

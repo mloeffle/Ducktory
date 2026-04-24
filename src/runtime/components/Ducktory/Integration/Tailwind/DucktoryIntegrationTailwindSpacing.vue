@@ -25,7 +25,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
 
     <div class="ducktory:grid ducktory:grid-cols-1 ducktory:lg:grid-cols-2 ducktory:gap-8">
       <!-- Spacing scale -->
-      <div v-if="theme.spacing">
+      <div v-if="theme.spacing" class="ducktory:col-span-1">
         <h3 class="ducktory:text-xs ducktory:font-semibold ducktory:uppercase ducktory:tracking-wide ducktory:text-secondary ducktory:opacity-60 ducktory:mb-3">
           Spacing Scale
         </h3>
@@ -57,7 +57,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
       </div>
 
       <!-- Breakpoints -->
-      <div v-if="theme.breakpoints.length > 0">
+      <div v-if="theme.breakpoints.length > 0" class="ducktory:col-span-2">
         <h3 class="ducktory:text-xs ducktory:font-semibold ducktory:uppercase ducktory:tracking-wide ducktory:text-secondary ducktory:opacity-60 ducktory:mb-3">
           Breakpoints
         </h3>
@@ -88,7 +88,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
       </div>
 
       <!-- Containers -->
-      <div v-if="theme.containers.length > 0">
+      <div v-if="theme.containers.length > 0" class="ducktory:col-span-2">
         <h3 class="ducktory:text-xs ducktory:font-semibold ducktory:uppercase ducktory:tracking-wide ducktory:text-secondary ducktory:opacity-60 ducktory:mb-3">
           Container Sizes
         </h3>
@@ -110,33 +110,6 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
             <code class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono ducktory:opacity-70 ducktory:shrink-0">
               {{ c.value }}
             </code>
-          </div>
-        </div>
-      </div>
-
-      <!-- Blur -->
-      <div v-if="theme.blur.length > 0">
-        <h3 class="ducktory:text-xs ducktory:font-semibold ducktory:uppercase ducktory:tracking-wide ducktory:text-secondary ducktory:opacity-60 ducktory:mb-3">
-          Blur
-        </h3>
-        <div class="ducktory:flex ducktory:flex-col ducktory:gap-3">
-          <div
-            v-for="b in theme.blur"
-            :key="b.variable"
-            class="ducktory:flex ducktory:items-center ducktory:gap-4"
-          >
-            <div
-              class="ducktory:w-12 ducktory:h-8 ducktory:rounded ducktory:bg-gradient-to-r ducktory:from-primary ducktory:to-secondary ducktory:shrink-0"
-              :style="{ filter: `blur(${b.value})` }"
-            />
-            <div>
-              <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
-                {{ b.name }}
-              </p>
-              <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50">
-                {{ b.value }}
-              </p>
-            </div>
           </div>
         </div>
       </div>

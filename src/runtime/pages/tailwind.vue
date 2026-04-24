@@ -18,6 +18,8 @@ useHead({ title: 'Ducktory - Tailwind CSS Preview' })
     <DucktoryIntegrationTailwindColorPalette />
     <DucktoryIntegrationTailwindTypography />
     <DucktoryIntegrationTailwindBorders />
+    <DucktoryIntegrationTailwindShadows />
     <DucktoryIntegrationTailwindSpacing />
+    <DucktoryIntegrationTailwindFilter />
   </div>
 </template>

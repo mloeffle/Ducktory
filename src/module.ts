@@ -198,23 +198,33 @@ function extendComponents(nuxt: Nuxt, options: DucktoryOptions, resolver: Resolv
     })
 
     addComponent({
-      name: 'DucktoryIntegrationTailwindColorPalette',
-      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindColorPalette.vue'),
-    })
-
-    addComponent({
-      name: 'DucktoryIntegrationTailwindTypography',
-      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindTypography.vue'),
-    })
-
-    addComponent({
       name: 'DucktoryIntegrationTailwindBorders',
       filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindBorders.vue'),
     })
 
     addComponent({
+      name: 'DucktoryIntegrationTailwindColorPalette',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindColorPalette.vue'),
+    })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindFilter',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindFilter.vue'),
+    })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindShadows',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindShadows.vue'),
+    })
+
+    addComponent({
       name: 'DucktoryIntegrationTailwindSpacing',
       filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindSpacing.vue'),
+    })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindTypography',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindTypography.vue'),
     })
   })
 }
