@@ -8,5 +8,5 @@ export type DucktoryIntegrationInfo = {
 export type DucktoryIntegration = {
   info: Omit<DucktoryIntegrationInfo, 'enabled'>
 
-  isEnabled: () => boolean
+  isEnabled: (rootDir: string) => boolean
 }

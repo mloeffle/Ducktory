@@ -24,5 +24,6 @@
     /* TODO: is registered correctly, but not shown as 'new' */
     --font-sans: 'Times New Roman', sans-serif;
 
-    /* TODO: other filters are not available, styles defined through eg `--tw-brightness`, so starting with tw but i cannot find the definitions for that */
+    /* ✅ TODO: other filters (general classes from @utilities) are not available, styles defined through eg `--tw-brightness`, so starting with tw but i cannot find the definitions for that */
+    /* TODO: overridden/extended utility classes are not shown */
 }

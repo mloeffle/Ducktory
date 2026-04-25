@@ -5,6 +5,17 @@ export interface TailwindThemeVar {
   origin: 'default' | 'overridden' | 'custom'
 }
 
+export interface TailwindStaticUtility {
+  name: string
+  css: string
+}
+
+export interface TailwindUtilityCategory {
+  name: string
+  statics: TailwindStaticUtility[]
+  functionals: string[]
+}
+
 export interface TailwindFontSizeVar extends TailwindThemeVar {
   lineHeightValue: string
 }
@@ -25,6 +36,7 @@ export interface TailwindColorGroup {
 
 export interface DucktoryTailwindTheme {
   enabled: boolean
+  utilityCategories: TailwindUtilityCategory[]
   colors: TailwindColorGroup[]
   fonts: TailwindThemeVar[]
   fontWeights: TailwindThemeVar[]

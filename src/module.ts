@@ -226,6 +226,11 @@ function extendComponents(nuxt: Nuxt, options: DucktoryOptions, resolver: Resolv
       name: 'DucktoryIntegrationTailwindTypography',
       filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindTypography.vue'),
     })
+
+    addComponent({
+      name: 'DucktoryIntegrationTailwindUtilities',
+      filePath: resolver.resolve('runtime/components/Ducktory/Integration/Tailwind/DucktoryIntegrationTailwindUtilities.vue'),
+    })
   })
 }
 
@@ -309,8 +314,18 @@ function registerCustomTypes() {
           singleValue: string
           origin: 'default' | 'overridden' | 'custom'
         }
+        interface TailwindStaticUtility {
+          name: string
+          css: string
+        }
+        interface TailwindUtilityCategory {
+          name: string
+          statics: TailwindStaticUtility[]
+          functionals: string[]
+        }
         interface DucktoryTailwindTheme {
           enabled: boolean
+          utilityCategories: TailwindUtilityCategory[]
           colors: TailwindColorGroup[]
           fonts: TailwindThemeVar[]
           fontWeights: TailwindThemeVar[]

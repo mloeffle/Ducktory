@@ -50,7 +50,7 @@ const theme = tailwindTheme
           </div>
         </div>
       </div>
-  
+
       <!-- Inset Shadows -->
       <div
         v-if="theme.insetShadows.length > 0"
@@ -80,10 +80,10 @@ const theme = tailwindTheme
           </div>
         </div>
       </div>
-  
+
       <!-- Drop Shadows -->
-      <div 
-        v-if="theme.dropShadows.length > 0" 
+      <div
+        v-if="theme.dropShadows.length > 0"
         class="ducktory:col-span-1"
       >
         <h3 class="ducktory:text-xs ducktory:font-semibold ducktory:uppercase ducktory:tracking-wide ducktory:text-secondary ducktory:opacity-60 ducktory:mb-4">

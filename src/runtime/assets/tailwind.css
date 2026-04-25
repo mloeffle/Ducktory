@@ -172,6 +172,7 @@
   --ducktory-tracking-wide: 0.025em;
   --ducktory-leading-tight: 1.25;
   --ducktory-radius-sm: 0.25rem;
+  --ducktory-radius-lg: 0.5rem;
   --ducktory-radius-xl: 0.75rem;
   --ducktory-radius-2xl: 1rem;
   --ducktory-default-transition-duration: 150ms;
@@ -240,6 +241,9 @@
 .ducktory\:mb-1 {
   margin-bottom: calc(var(--ducktory-spacing) * 1);
 }
+.ducktory\:mb-2 {
+  margin-bottom: calc(var(--ducktory-spacing) * 2);
+}
 .ducktory\:mb-3 {
   margin-bottom: calc(var(--ducktory-spacing) * 3);
 }
@@ -269,6 +273,9 @@
 }
 .ducktory\:hidden {
   display: none;
+}
+.ducktory\:inline-flex {
+  display: inline-flex;
 }
 .ducktory\:h-3 {
   height: calc(var(--ducktory-spacing) * 3);
@@ -384,6 +391,9 @@
 .ducktory\:gap-1 {
   gap: calc(var(--ducktory-spacing) * 1);
 }
+.ducktory\:gap-1\.5 {
+  gap: calc(var(--ducktory-spacing) * 1.5);
+}
 .ducktory\:gap-2 {
   gap: calc(var(--ducktory-spacing) * 2);
 }
@@ -435,6 +445,9 @@
 .ducktory\:rounded-full {
   border-radius: calc(infinity * 1px);
 }
+.ducktory\:rounded-lg {
+  border-radius: var(--ducktory-radius-lg);
+}
 .ducktory\:rounded-sm {
   border-radius: var(--ducktory-radius-sm);
 }
@@ -484,6 +497,18 @@
 .ducktory\:bg-gray {
   background-color: var(--ducktory-color-gray);
 }
+.ducktory\:bg-gray\/5 {
+  background-color: var(--ducktory-color-gray);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--ducktory-color-gray) 5%, transparent);
+  }
+}
+.ducktory\:bg-gray\/10 {
+  background-color: var(--ducktory-color-gray);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--ducktory-color-gray) 10%, transparent);
+  }
+}
 .ducktory\:bg-gray\/20 {
   background-color: var(--ducktory-color-gray);
   @supports (color: color-mix(in lab, red, red)) {
@@ -492,6 +517,12 @@
 }
 .ducktory\:bg-primary {
   background-color: var(--ducktory-color-primary);
+}
+.ducktory\:bg-primary\/10 {
+  background-color: var(--ducktory-color-primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--ducktory-color-primary) 10%, transparent);
+  }
 }
 .ducktory\:bg-primary\/40 {
   background-color: var(--ducktory-color-primary);
@@ -541,11 +572,26 @@
 .ducktory\:px-1 {
   padding-inline: calc(var(--ducktory-spacing) * 1);
 }
+.ducktory\:px-2 {
+  padding-inline: calc(var(--ducktory-spacing) * 2);
+}
+.ducktory\:px-2\.5 {
+  padding-inline: calc(var(--ducktory-spacing) * 2.5);
+}
+.ducktory\:px-3 {
+  padding-inline: calc(var(--ducktory-spacing) * 3);
+}
 .ducktory\:px-4 {
   padding-inline: calc(var(--ducktory-spacing) * 4);
 }
 .ducktory\:px-8 {
   padding-inline: calc(var(--ducktory-spacing) * 8);
+}
+.ducktory\:py-0\.5 {
+  padding-block: calc(var(--ducktory-spacing) * 0.5);
+}
+.ducktory\:py-1 {
+  padding-block: calc(var(--ducktory-spacing) * 1);
 }
 .ducktory\:py-2 {
   padding-block: calc(var(--ducktory-spacing) * 2);
@@ -567,6 +613,9 @@
 }
 .ducktory\:text-center {
   text-align: center;
+}
+.ducktory\:text-left {
+  text-align: left;
 }
 .ducktory\:text-right {
   text-align: right;
@@ -598,8 +647,14 @@
   font-size: var(--ducktory-text-xs);
   line-height: var(--tw-leading, var(--ducktory-text-xs--line-height));
 }
+.ducktory\:text-\[9px\] {
+  font-size: 9px;
+}
 .ducktory\:text-\[10px\] {
   font-size: 10px;
+}
+.ducktory\:text-\[11px\] {
+  font-size: 11px;
 }
 .ducktory\:leading-tight {
   --tw-leading: var(--ducktory-leading-tight);
@@ -674,10 +729,49 @@
   transition-timing-function: var(--tw-ease, var(--ducktory-default-transition-timing-function));
   transition-duration: var(--tw-duration, var(--ducktory-default-transition-duration));
 }
+.ducktory\:transition-colors {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--ducktory-default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--ducktory-default-transition-duration));
+}
+.ducktory\:outline-none {
+  --tw-outline-style: none;
+  outline-style: none;
+}
 .ducktory\:hover\:border-secondary {
   &:hover {
     @media (hover: hover) {
       border-color: var(--ducktory-color-secondary);
+    }
+  }
+}
+.ducktory\:hover\:bg-gray\/10 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--ducktory-color-gray);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--ducktory-color-gray) 10%, transparent);
+      }
+    }
+  }
+}
+.ducktory\:hover\:bg-gray\/20 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--ducktory-color-gray);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--ducktory-color-gray) 20%, transparent);
+      }
+    }
+  }
+}
+.ducktory\:hover\:bg-primary\/20 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--ducktory-color-primary);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--ducktory-color-primary) 20%, transparent);
+      }
     }
   }
 }
@@ -696,6 +790,16 @@
     @media (hover: hover) {
       color: var(--ducktory-color-primary);
     }
+  }
+}
+.ducktory\:focus\:border-primary {
+  &:focus {
+    border-color: var(--ducktory-color-primary);
+  }
+}
+.ducktory\:md\:grid-cols-2 {
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .ducktory\:md\:grid-cols-4 {

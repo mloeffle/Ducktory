@@ -17,7 +17,7 @@ const allIntegrations = [
 export function loadIntegrations(logger: consola.ConsolaInstance, nuxt: Nuxt) {
   logger.debug('Checking integrations')
   for (const integration of allIntegrations) {
-    const enabled = integration.isEnabled()
+    const enabled = integration.isEnabled(nuxt.options.rootDir)
 
     logger.debug(`Integration "${integration.info.name}": ${enabled ? '✅' : '❌'}`)
     integrations.set(integration.info.name, {

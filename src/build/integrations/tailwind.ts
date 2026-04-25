@@ -1,6 +1,6 @@
 import type { DucktoryIntegration } from '../../types/DucktoryIntegration'
-import { existsSync } from 'node:fs'                                                                                                                                                                                                           
-import { join } from 'node:path' 
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 
 export const tailwindIntegration = {
   info: {
@@ -9,7 +9,7 @@ export const tailwindIntegration = {
     icon: 'simple-icons:tailwindcss',
   },
 
-  isEnabled() {
-    return existsSync(join(process.cwd(), 'node_modules/tailwindcss'))
+  isEnabled(rootDir: string) {
+    return existsSync(join(rootDir, 'node_modules/tailwindcss'))
   },
 } satisfies DucktoryIntegration

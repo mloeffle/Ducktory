@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useHead } from '#app'
+import { tailwindEnabled } from '#build/ducktory-tailwind-config.mjs'
 
 useHead({ title: 'Ducktory - Tailwind CSS Preview' })
 </script>
@@ -15,11 +16,36 @@ useHead({ title: 'Ducktory - Tailwind CSS Preview' })
       </p>
     </div>
 
-    <DucktoryIntegrationTailwindColorPalette />
-    <DucktoryIntegrationTailwindTypography />
-    <DucktoryIntegrationTailwindBorders />
-    <DucktoryIntegrationTailwindShadows />
-    <DucktoryIntegrationTailwindSpacing />
-    <DucktoryIntegrationTailwindFilter />
+    <section v-if="!tailwindEnabled">
+      <section
+        class="ducktory:bg-white ducktory:rounded-2xl ducktory:p-6 ducktory:text-center ducktory:text-secondary ducktory:opacity-60"
+      >
+        Tailwind CSS is not installed in this project.
+      </section>
+    </section>
+    <template v-else>
+      <section
+        class="ducktory:bg-white ducktory:rounded-2xl ducktory:p-6 ducktory:text-center ducktory:text-secondary ducktory:opacity-60"
+      >
+        Note that the tailwind integration is still a WIP and not all custom added styles are loaded properly.
+        <br>
+        Currently known issues:
+        <ul>
+          <li>custom classes like `blur-2xs` are not sorted properly</li>
+          <li>custom spacing values are not shown as `new`</li>
+          <li>custom font is not shown as `new`</li>
+          <li>overridden/extended utility classes are not shown at all</li>
+          <li>utilities are currently just listed and not previewed</li>
+        </ul>
+      </section>
+
+      <DucktoryIntegrationTailwindColorPalette />
+      <DucktoryIntegrationTailwindTypography />
+      <DucktoryIntegrationTailwindBorders />
+      <DucktoryIntegrationTailwindShadows />
+      <DucktoryIntegrationTailwindSpacing />
+      <DucktoryIntegrationTailwindFilter />
+      <DucktoryIntegrationTailwindUtilities />
+    </template>
   </div>
 </template>

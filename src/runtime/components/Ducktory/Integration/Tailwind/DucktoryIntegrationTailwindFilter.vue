@@ -2,9 +2,6 @@
 import { tailwindEnabled, tailwindTheme } from '#build/ducktory-tailwind-config.mjs'
 
 const theme = tailwindTheme
-
-// Build a visual spacing scale: show multiples of the base unit
-const spacingScale = [1, 2, 4, 7, 8, 12, 16, 20, 24, 32, 40, 48, 64]
 </script>
 
 <template>

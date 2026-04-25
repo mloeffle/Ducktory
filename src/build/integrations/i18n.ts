@@ -5,7 +5,7 @@ export const i18nIntegration = {
     name: 'Nuxt i18n',
   },
 
-  isEnabled() {
+  isEnabled(_rootDir: string) {
     return false
   },
 } satisfies DucktoryIntegration
