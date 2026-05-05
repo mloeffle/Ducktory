@@ -36,11 +36,11 @@ const defaultColors = tailwindTheme?.colors.filter(c => c.origin === 'default') 
             <span class="ducktory:text-xs ducktory:text-secondary ducktory:capitalize">{{ color.name }}</span>
             <span
               v-if="color.origin === 'overridden'"
-              class="ducktory:text-[10px] ducktory:bg-amber-100 ducktory:text-amber-800 ducktory:px-1 ducktory:rounded"
+              class="ducktory:text-3 ducktory:bg-amber-100 ducktory:text-amber-800 ducktory:px-1 ducktory:rounded"
             >mod</span>
             <span
               v-else
-              class="ducktory:text-[10px] ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
+              class="ducktory:text-3 ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
             >new</span>
           </div>
 

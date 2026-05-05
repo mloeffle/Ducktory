@@ -43,7 +43,7 @@ const theme = tailwindTheme
               <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
                 {{ s.variable }}
               </p>
-              <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
+              <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
                 {{ s.value }}
               </p>
             </div>
@@ -73,7 +73,7 @@ const theme = tailwindTheme
               <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
                 {{ s.variable }}
               </p>
-              <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
+              <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
                 {{ s.value }}
               </p>
             </div>
@@ -103,7 +103,7 @@ const theme = tailwindTheme
               <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
                 {{ s.variable }}
               </p>
-              <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
+              <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-50 ducktory:truncate">
                 {{ s.value }}
               </p>
             </div>

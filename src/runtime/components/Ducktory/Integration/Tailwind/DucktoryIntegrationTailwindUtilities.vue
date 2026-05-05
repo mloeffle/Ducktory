@@ -129,7 +129,7 @@ function copy(text: string) {
             {{ prefix }}-<span class="ducktory:opacity-60">{value}</span>
             <span
               v-if="copied === prefix + '-'"
-              class="ducktory:text-[9px] ducktory:opacity-70"
+              class="ducktory:text2 ducktory:opacity-70"
             >✓</span>
           </span>
         </div>
@@ -147,10 +147,10 @@ function copy(text: string) {
             @click="copy(u.name)"
           >
             <code class="ducktory:text-xs ducktory:font-mono ducktory:text-primary ducktory:shrink-0">{{ u.name }}</code>
-            <span class="ducktory:text-[11px] ducktory:text-secondary ducktory:opacity-40 ducktory:truncate ducktory:font-mono">{{ u.css }}</span>
+            <span class="ducktory:text3 ducktory:text-secondary ducktory:opacity-40 ducktory:truncate ducktory:font-mono">{{ u.css }}</span>
             <span
               v-if="copied === u.name"
-              class="ducktory:text-[9px] ducktory:text-secondary ducktory:opacity-60 ducktory:ml-auto ducktory:shrink-0"
+              class="ducktory:text2 ducktory:text-secondary ducktory:opacity-60 ducktory:ml-auto ducktory:shrink-0"
             >copied</span>
           </button>
         </div>

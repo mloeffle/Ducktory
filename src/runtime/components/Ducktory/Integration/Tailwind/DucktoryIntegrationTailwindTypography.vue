@@ -36,7 +36,7 @@ const theme = tailwindTheme
               <span class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono ducktory:opacity-70">{{ font.variable }}</span>
               <span
                 v-if="font.origin !== 'default'"
-                class="ducktory:text-[10px] ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
+                class="ducktory:text-3 ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
               >custom</span>
             </div>
             <p
@@ -45,7 +45,7 @@ const theme = tailwindTheme
             >
               The quick brown fox
             </p>
-            <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:truncate ducktory:mt-0.5">
+            <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:truncate ducktory:mt-0.5">
               {{ font.value }}
             </p>
           </div>
@@ -70,7 +70,7 @@ const theme = tailwindTheme
               class="ducktory:text-secondary ducktory:leading-tight ducktory:truncate"
               :style="{ fontSize: size.value }"
             >The quick brown fox</span>
-            <span class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
+            <span class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
               {{ size.value }}
             </span>
           </div>
@@ -95,7 +95,7 @@ const theme = tailwindTheme
               class="ducktory:text-base ducktory:text-secondary"
               :style="{ fontWeight: weight.value }"
             >The quick brown fox</span>
-            <span class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
+            <span class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
               {{ weight.value }}
             </span>
           </div>
@@ -122,7 +122,7 @@ const theme = tailwindTheme
                 class="ducktory:text-sm ducktory:text-secondary ducktory:truncate"
                 :style="{ letterSpacing: t.value }"
               >The quick brown fox</span>
-              <span class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
+              <span class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:ml-auto ducktory:shrink-0">
                 {{ t.value }}
               </span>
             </div>
@@ -147,7 +147,7 @@ const theme = tailwindTheme
                 class="ducktory:text-sm ducktory:text-secondary ducktory:flex-1 ducktory:min-w-0"
                 :style="{ lineHeight: l.value }"
               >The quick brown fox jumps over the lazy dog and keeps going.</span>
-              <span class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:shrink-0">
+              <span class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:shrink-0">
                 {{ l.value }}
               </span>
             </div>

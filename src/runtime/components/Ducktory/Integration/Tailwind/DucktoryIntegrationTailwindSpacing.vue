@@ -36,7 +36,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
           Base unit: <code class="ducktory:font-mono ducktory:bg-gray/20 ducktory:px-1 ducktory:rounded">--spacing = {{ theme.spacing.value }}</code>
           <span
             v-if="theme.spacing.origin !== 'default'"
-            class="ducktory:ml-1 ducktory:text-[10px] ducktory:bg-amber-100 ducktory:text-amber-800 ducktory:px-1 ducktory:rounded"
+            class="ducktory:ml-1 ducktory:text-3 ducktory:bg-amber-100 ducktory:text-amber-800 ducktory:px-1 ducktory:rounded"
           >custom</span>
         </p>
         <div class="ducktory:flex ducktory:flex-col ducktory:gap-2">
@@ -52,7 +52,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
               class="ducktory:bg-primary ducktory:h-3 ducktory:rounded-sm ducktory:shrink-0"
               :style="{ width: `calc(${theme.spacing!.value} * ${n})` }"
             />
-            <span class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-40 ducktory:font-mono ducktory:ml-auto ducktory:shrink-0">
+            <span class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-40 ducktory:font-mono ducktory:ml-auto ducktory:shrink-0">
               {{ n }}&times;{{ theme.spacing.value }}
             </span>
           </div>
@@ -85,7 +85,7 @@ const spacingScale = [1, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64]
             <div class="ducktory:flex ducktory:items-center ducktory:gap-1 ducktory:shrink-0">
               <span
                 v-if="bp.origin !== 'default'"
-                class="ducktory:text-[10px] ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
+                class="ducktory:text-3 ducktory:bg-emerald-100 ducktory:text-emerald-800 ducktory:px-1 ducktory:rounded"
               >custom</span>
               <code class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono ducktory:opacity-70">{{ bp.value }}</code>
             </div>

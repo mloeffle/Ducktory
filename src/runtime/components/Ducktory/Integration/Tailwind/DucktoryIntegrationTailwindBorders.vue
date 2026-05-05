@@ -39,7 +39,7 @@ const theme = tailwindTheme
             <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
               {{ r.name }}
             </p>
-            <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50">
+            <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-50">
               {{ r.value }}
             </p>
           </div>
@@ -53,7 +53,7 @@ const theme = tailwindTheme
             <p class="ducktory:text-xs ducktory:text-secondary ducktory:font-mono">
               full
             </p>
-            <p class="ducktory:text-[10px] ducktory:text-secondary ducktory:opacity-50">
+            <p class="ducktory:text-3 ducktory:text-secondary ducktory:opacity-50">
               9999px
             </p>
           </div>
